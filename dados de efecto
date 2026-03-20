@@ -1,0 +1,1512 @@
+Base de Datos Técnica de Conjuros: D&D 5e (PHB & SRD)
+
+[
+  {
+    "nombre_espanol": "Amistad",
+    "nivel": 0,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Burla Cruel",
+    "nivel": 0,
+    "dados_efecto": "1d4"
+  },
+  {
+    "nombre_espanol": "Druidismo",
+    "nivel": 0,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Estallido Arcano",
+    "nivel": 0,
+    "dados_efecto": "1d10"
+  },
+  {
+    "nombre_espanol": "Ilusión Menor",
+    "nivel": 0,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Llama Sagrada",
+    "nivel": 0,
+    "dados_efecto": "1d8"
+  },
+  {
+    "nombre_espanol": "Luces Danzantes",
+    "nivel": 0,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Látigo de Espinas",
+    "nivel": 0,
+    "dados_efecto": "1d6"
+  },
+  {
+    "nombre_espanol": "Mano de Mago",
+    "nivel": 0,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Mensaje",
+    "nivel": 0,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Prestidigitación",
+    "nivel": 0,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Producción de Llama",
+    "nivel": 0,
+    "dados_efecto": "1d8"
+  },
+  {
+    "nombre_espanol": "Reparar",
+    "nivel": 0,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Resistencia",
+    "nivel": 0,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Rociada de Veneno",
+    "nivel": 0,
+    "dados_efecto": "1d12"
+  },
+  {
+    "nombre_espanol": "Sacudida Eléctrica",
+    "nivel": 0,
+    "dados_efecto": "1d8"
+  },
+  {
+    "nombre_espanol": "Taumaturgia",
+    "nivel": 0,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Toque Gélido",
+    "nivel": 0,
+    "dados_efecto": "1d8"
+  },
+  {
+    "nombre_espanol": "Alarma",
+    "nivel": 1,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Armadura de Mago",
+    "nivel": 1,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Curar Heridas",
+    "nivel": 1,
+    "dados_efecto": "1d8 + modificador de característica para el lanzamiento de conjuros"
+  },
+  {
+    "nombre_espanol": "Detectar Magia",
+    "nivel": 1,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Dormir",
+    "nivel": 1,
+    "dados_efecto": "5d8"
+  },
+  {
+    "nombre_espanol": "Escudo",
+    "nivel": 1,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Fuego Feérico",
+    "nivel": 1,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Grasa",
+    "nivel": 1,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Hablar con los Animales",
+    "nivel": 1,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Hechizar Persona",
+    "nivel": 1,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Manos Ardientes",
+    "nivel": 1,
+    "dados_efecto": "3d6"
+  },
+  {
+    "nombre_espanol": "Misil Mágico",
+    "nivel": 1,
+    "dados_efecto": "1d4 + 1"
+  },
+  {
+    "nombre_espanol": "Onda Atronadora",
+    "nivel": 1,
+    "dados_efecto": "2d8"
+  },
+  {
+    "nombre_espanol": "Palabra de Sanación",
+    "nivel": 1,
+    "dados_efecto": "1d4 + modificador de característica para el lanzamiento de conjuros"
+  },
+  {
+    "nombre_espanol": "Rayo de Dolencia",
+    "nivel": 1,
+    "dados_efecto": "2d8"
+  },
+  {
+    "nombre_espanol": "Reprensión Infernal",
+    "nivel": 1,
+    "dados_efecto": "2d10"
+  },
+  {
+    "nombre_espanol": "Virote Encantado",
+    "nivel": 1,
+    "dados_efecto": "4d6"
+  },
+  {
+    "nombre_espanol": "Arma Espiritual",
+    "nivel": 2,
+    "dados_efecto": "1d8 + modificador de característica para el lanzamiento de conjuros"
+  },
+  {
+    "nombre_espanol": "Calmar Emociones",
+    "nivel": 2,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Fuerza Fantasmal",
+    "nivel": 2,
+    "dados_efecto": "1d6"
+  },
+  {
+    "nombre_espanol": "Nube de Dagas",
+    "nivel": 2,
+    "dados_efecto": "4d4"
+  },
+  {
+    "nombre_espanol": "Oscuridad",
+    "nivel": 2,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Rayo Abrasador",
+    "nivel": 2,
+    "dados_efecto": "2d6"
+  },
+  {
+    "nombre_espanol": "Rayo de Enfequecimiento",
+    "nivel": 2,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Restablecimiento Menor",
+    "nivel": 2,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Sentido Animal",
+    "nivel": 2,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Bola de Fuego",
+    "nivel": 3,
+    "dados_efecto": "8d6"
+  },
+  {
+    "nombre_espanol": "Crecimiento Vegetal",
+    "nivel": 3,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Disipar Magia",
+    "nivel": 3,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Espíritus Guardianes",
+    "nivel": 3,
+    "dados_efecto": "3d8"
+  },
+  {
+    "nombre_espanol": "Intermitencia",
+    "nivel": 3,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Lanzar Maldición",
+    "nivel": 3,
+    "dados_efecto": "1d8"
+  },
+  {
+    "nombre_espanol": "Miedo",
+    "nivel": 3,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Relámpago",
+    "nivel": 3,
+    "dados_efecto": "8d6"
+  },
+  {
+    "nombre_espanol": "Confusión",
+    "nivel": 4,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Dominar Bestia",
+    "nivel": 4,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Invisibilidad Mayor",
+    "nivel": 4,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Marchitar",
+    "nivel": 4,
+    "dados_efecto": "8d8"
+  },
+  {
+    "nombre_espanol": "Muro de Fuego",
+    "nivel": 4,
+    "dados_efecto": "5d8"
+  },
+  {
+    "nombre_espanol": "Comunión con la Naturaleza",
+    "nivel": 5,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Cono de Frío",
+    "nivel": 5,
+    "dados_efecto": "8d8"
+  },
+  {
+    "nombre_espanol": "Curar Heridas en Masa",
+    "nivel": 5,
+    "dados_efecto": "3d8 + modificador de característica para el lanzamiento de conjuros"
+  },
+  {
+    "nombre_espanol": "Dominar Persona",
+    "nivel": 5,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Golpe de Llamas",
+    "nivel": 5,
+    "dados_efecto": "4d6 + 4d6"
+  },
+  {
+    "nombre_espanol": "Similitud",
+    "nivel": 5,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Desintegrar",
+    "nivel": 6,
+    "dados_efecto": "10d6 + 40"
+  },
+  {
+    "nombre_espanol": "Sanar",
+    "nivel": 6,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Dedo de la Muerte",
+    "nivel": 7,
+    "dados_efecto": "7d8 + 30"
+  },
+  {
+    "nombre_espanol": "Regenerar",
+    "nivel": 7,
+    "dados_efecto": "4d8 + 15"
+  },
+  {
+    "nombre_espanol": "Tormenta de Fuego",
+    "nivel": 7,
+    "dados_efecto": "7d10"
+  },
+  {
+    "nombre_espanol": "Terremoto",
+    "nivel": 8,
+    "dados_efecto": "5d6"
+  },
+  {
+    "nombre_espanol": "Deseo",
+    "nivel": 9,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Palabra de Poder: Matar",
+    "nivel": 9,
+    "dados_efecto": "N/A"
+  },
+  {
+    "nombre_espanol": "Parar el Tiempo",
+    "nivel": 9,
+    "dados_efecto": "N/A"
+  }
+]
+
+
+
+__________________________
+
+
+[
+  {
+    "nombre": "Acometer",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Adivinación",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Alarma",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Alterar el propio aspecto",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Amistad con los animales",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Animar a los muertos",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Animar objetos",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Antipatía/Simpatía",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Apariencia",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Arma espiritual",
+    "dados_de_efecto": "1d8 + modificador"
+  },
+  {
+    "nombre": "Arma mágica",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Armadura de Agathys",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Armadura de mago",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Asustar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Atadura planar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Aura de pureza",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Aura de santidad",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Aura de vida",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Aura de vitalidad",
+    "dados_de_efecto": "2d6"
+  },
+  {
+    "nombre": "Auxilio",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Banquete de los héroes",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Baya buena",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Bendecir",
+    "dados_de_efecto": "1d4"
+  },
+  {
+    "nombre": "Boca mágica",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Bola de fuego",
+    "dados_de_efecto": "8d6"
+  },
+  {
+    "nombre": "Bola de fuego de liberación retardada",
+    "dados_de_efecto": "12d6"
+  },
+  {
+    "nombre": "Brazos de Hadar",
+    "dados_de_efecto": "2d6"
+  },
+  {
+    "nombre": "Burla cruel",
+    "dados_de_efecto": "1d4"
+  },
+  {
+    "nombre": "Caída de pluma",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Calmar emociones",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Caminar sobre las aguas",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Campana de difuntos",
+    "dados_de_efecto": "1d8"
+  },
+  {
+    "nombre": "Campo antimagia",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Ceguera/Sordera",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Cerradura arcana",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Círculo de muerte",
+    "dados_de_efecto": "8d6"
+  },
+  {
+    "nombre": "Círculo de poder",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Círculo de teletransporte",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Clariaudiencia/Clarividencia",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Clon",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Cofre secreto de Leomund",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Color saltón",
+    "dados_de_efecto": "6d10"
+  },
+  {
+    "nombre": "Comando",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Comprensión idiomática",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Comunión",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Comunión con la naturaleza",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Confusión",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Conjurar animales",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Conjurar celestiales",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Conjurar elementales",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Conjurar seres feéricos",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Cono de frío",
+    "dados_de_efecto": "8d8"
+  },
+  {
+    "nombre": "Consagrar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Contagio",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Contraconjuro",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Contraoda",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Controlar agua",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Controlar clima",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Controlar muertos vivientes",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Copias exactas",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Cordón de flechas",
+    "dados_de_efecto": "1d6"
+  },
+  {
+    "nombre": "Corona de locura",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Crecimiento de espinas",
+    "dados_de_efecto": "2d4"
+  },
+  {
+    "nombre": "Crecimiento vegetal",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Crear comida y agua",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Crear muertos vivientes",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Cuerpo gaseoso",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Curar heridas",
+    "dados_de_efecto": "1d8 + modificador"
+  },
+  {
+    "nombre": "Curar heridas en masa",
+    "dados_de_efecto": "1d8 + modificador"
+  },
+  {
+    "nombre": "Danza irresistible de Otto",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Debilitar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Dedo de la muerte",
+    "dados_de_efecto": "7d8 + 30"
+  },
+  {
+    "nombre": "Deseo",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Desintegrar",
+    "dados_de_efecto": "10d6 + 40"
+  },
+  {
+    "nombre": "Desplazamiento de plano",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Despertar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Desterrar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Destierro",
+    "dados_de_efecto": "5d10"
+  },
+  {
+    "nombre": "Destrucción",
+    "dados_de_efecto": "14d6"
+  },
+  {
+    "nombre": "Destrucción colérica",
+    "dados_de_efecto": "1d6"
+  },
+  {
+    "nombre": "Destrucción deslumbrante",
+    "dados_de_efecto": "3d8"
+  },
+  {
+    "nombre": "Destrucción estruendosa",
+    "dados_de_efecto": "2d6"
+  },
+  {
+    "nombre": "Destrucción marcante",
+    "dados_de_efecto": "2d6"
+  },
+  {
+    "nombre": "Destrucción punzante",
+    "dados_de_efecto": "1d6"
+  },
+  {
+    "nombre": "Detectar el bien y el mal",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Detectar magia",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Detectar pensamientos",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Detectar trampas",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Detectar veneno y enfermedad",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Disfrazarse",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Disipar el bien y el mal",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Disipar magia",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Divinación",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Dominar bestia",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Dominar monstruo",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Dominar persona",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Don de lenguas",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Dormir",
+    "dados_de_efecto": "5d8"
+  },
+  {
+    "nombre": "Drenaje de energía",
+    "dados_de_efecto": "8d8"
+  },
+  {
+    "nombre": "Elaborar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Eliminar maldición",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Enajenación",
+    "dados_de_efecto": "4d6"
+  },
+  {
+    "nombre": "Encontrar el camino",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Encontrar familiar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Encontrar objeto",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Encontrar trampas",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Enmarañar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Enredadera protectora",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Enlentecer",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Entender idiomas",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Enviar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Escritura ilusoria",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Escudo",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Escudo de fe",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Escudo de fuego",
+    "dados_de_efecto": "2d8"
+  },
+  {
+    "nombre": "Escudriñar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Esfera congelante de Otiluke",
+    "dados_de_efecto": "10d6"
+  },
+  {
+    "nombre": "Esfera elástica de Otiluke",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Esfera flamígera",
+    "dados_de_efecto": "2d6"
+  },
+  {
+    "nombre": "Esfera vitriólica",
+    "dados_de_efecto": "10d4"
+  },
+  {
+    "nombre": "Espada de Mordenkainen",
+    "dados_de_efecto": "3d10"
+  },
+  {
+    "nombre": "Espinas",
+    "dados_de_efecto": "2d4"
+  },
+  {
+    "nombre": "Espejismo arcano",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Espíritus guardianes",
+    "dados_de_efecto": "3d8"
+  },
+  {
+    "nombre": "Estallido arcano",
+    "dados_de_efecto": "1d10"
+  },
+  {
+    "nombre": "Estallido solar",
+    "dados_de_efecto": "12d6"
+  },
+  {
+    "nombre": "Estela de viento",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Expedición retirada",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Explosión de fuego",
+    "dados_de_efecto": "1d10"
+  },
+  {
+    "nombre": "Explosión mental",
+    "dados_de_efecto": "8d6"
+  },
+  {
+    "nombre": "Falsa vida",
+    "dados_de_efecto": "1d4 + 4"
+  },
+  {
+    "nombre": "Favor divino",
+    "dados_de_efecto": "1d4"
+  },
+  {
+    "nombre": "Festín de los héroes",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Filo de fuego",
+    "dados_de_efecto": "3d6"
+  },
+  {
+    "nombre": "Flecha ácida de Melf",
+    "dados_de_efecto": "4d4"
+  },
+  {
+    "nombre": "Flecha de relámpago",
+    "dados_de_efecto": "4d8"
+  },
+  {
+    "nombre": "Flotar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Forma arbórea",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Forma gaseosa",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Formas de animales",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Fuego feérico",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Fuerza fantasmal",
+    "dados_de_efecto": "1d6"
+  },
+  {
+    "nombre": "Furia de la naturaleza",
+    "dados_de_efecto": "4d6"
+  },
+  {
+    "nombre": "Garrote",
+    "dados_de_efecto": "1d8"
+  },
+  {
+    "nombre": "Geas",
+    "dados_de_efecto": "5d10"
+  },
+  {
+    "nombre": "Globo de invulnerabilidad",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Golpe asolador",
+    "dados_de_efecto": "8d8"
+  },
+  {
+    "nombre": "Golpe de viento",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Golpe flamígero",
+    "dados_de_efecto": "4d6"
+  },
+  {
+    "nombre": "Gracia felina",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Gran restauración",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Grifo",
+    "dados_de_efecto": "5d8"
+  },
+  {
+    "nombre": "Guía",
+    "dados_de_efecto": "1d4"
+  },
+  {
+    "nombre": "Hablar con los animales",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Hablar con los muertos",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Hablar con las plantas",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Hambre de Hadar",
+    "dados_de_efecto": "2d6"
+  },
+  {
+    "nombre": "Hechizar persona",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Heroísmo",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Hojas afiladas",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Identificar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Ilusión menor",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Ilusión programada",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Imagen mayor",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Imagen silenciosa",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Immolación",
+    "dados_de_efecto": "8d6"
+  },
+  {
+    "nombre": "Imponer herida",
+    "dados_de_efecto": "3d10"
+  },
+  {
+    "nombre": "Inmovilizar animal",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Inmovilizar persona",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Inmovilizar monstruo",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Infección",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Insecto gigante",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Intermitencia",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Invisibilidad",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Invisibilidad mayor",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Invocar elementales",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Jaula de fuerza",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Laberinto",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Lanzar maldición",
+    "dados_de_efecto": "1d8"
+  },
+  {
+    "nombre": "Látigo de espinas",
+    "dados_de_efecto": "1d6"
+  },
+  {
+    "nombre": "Levitar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Libertad de movimiento",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Llama sagrada",
+    "dados_de_efecto": "1d8"
+  },
+  {
+    "nombre": "Llamar al relámpago",
+    "dados_de_efecto": "3d10"
+  },
+  {
+    "nombre": "Localizar criatura",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Localizar objeto",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Luces danzantes",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Luz",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Luz del día",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Malla de espinas",
+    "dados_de_efecto": "1d10"
+  },
+  {
+    "nombre": "Mano de mago",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Mano de Bigby",
+    "dados_de_efecto": "4d8"
+  },
+  {
+    "nombre": "Mansión magnífica de Mordenkainen",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Manto de cruzado",
+    "dados_de_efecto": "1d4"
+  },
+  {
+    "nombre": "Marca del cazador",
+    "dados_de_efecto": "1d6"
+  },
+  {
+    "nombre": "Mazo espiritual",
+    "dados_de_efecto": "1d8 + modificador"
+  },
+  {
+    "nombre": "Mensaje",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Mente en blanco",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Metamorfosis",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Miedo",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Mirada penetrante",
+    "dados_de_efecto": "4d10"
+  },
+  {
+    "nombre": "Modificar memoria",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Mover tierra",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Muro de agua",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Muro de espinas",
+    "dados_de_efecto": "7d8"
+  },
+  {
+    "nombre": "Muro de fuego",
+    "dados_de_efecto": "5d8"
+  },
+  {
+    "nombre": "Muro de fuerza",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Muro de hielo",
+    "dados_de_efecto": "10d6"
+  },
+  {
+    "nombre": "Muro de piedra",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Muro prismático",
+    "dados_de_efecto": "10d6"
+  },
+  {
+    "nombre": "Muro de viento",
+    "dados_de_efecto": "3d8"
+  },
+  {
+    "nombre": "Nube de dagas",
+    "dados_de_efecto": "4d4"
+  },
+  {
+    "nombre": "Nube incendiaria",
+    "dados_de_efecto": "10d8"
+  },
+  {
+    "nombre": "Nube de oscurecimiento",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Niebla brumosa",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Ocultar objeto",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Ola atronadora",
+    "dados_de_efecto": "2d8"
+  },
+  {
+    "nombre": "Onda destructiva",
+    "dados_de_efecto": "5d6"
+  },
+  {
+    "nombre": "Orbe cromático",
+    "dados_de_efecto": "3d8"
+  },
+  {
+    "nombre": "Oscuridad",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Palabra de curación masiva",
+    "dados_de_efecto": "1d4 + modificador"
+  },
+  {
+    "nombre": "Palabra de poder: aturdir",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Palabra de poder: dolor",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Palabra de poder: matar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Palabra de poder: sanar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Palabra de retorno",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Palabra sanadora",
+    "dados_de_efecto": "1d4 + modificador"
+  },
+  {
+    "nombre": "Paso brumoso",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Paso de los árboles",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Paso dimensional",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Piel de corteza",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Piel de piedra",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Polimorfia",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Prisión mental",
+    "dados_de_efecto": "5d10"
+  },
+  {
+    "nombre": "Proyectil mágico",
+    "dados_de_efecto": "1d4 + 1"
+  },
+  {
+    "nombre": "Protección contra el bien y el mal",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Protección contra energía",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Protección contra veneno",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Proyectar imagen",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Purificar comida y bebida",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Ráfaga",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Ralentizar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Rayo abrasador",
+    "dados_de_efecto": "2d6"
+  },
+  {
+    "nombre": "Rayo de dolencia",
+    "dados_de_efecto": "2d8"
+  },
+  {
+    "nombre": "Rayo de escarcha",
+    "dados_de_efecto": "1d8"
+  },
+  {
+    "nombre": "Rayo de sol",
+    "dados_de_efecto": "6d8"
+  },
+  {
+    "nombre": "Rayo relampagueante",
+    "dados_de_efecto": "8d6"
+  },
+  {
+    "nombre": "Reencarnar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Regenerar",
+    "dados_de_efecto": "4d8 + 15"
+  },
+  {
+    "nombre": "Reprensión infernal",
+    "dados_de_efecto": "2d10"
+  },
+  {
+    "nombre": "Respirar bajo el agua",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Resurrección",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Revivir",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Rociada de color",
+    "dados_de_efecto": "6d10"
+  },
+  {
+    "nombre": "Rociada de veneno",
+    "dados_de_efecto": "1d12"
+  },
+  {
+    "nombre": "Ruina",
+    "dados_de_efecto": "8d8"
+  },
+  {
+    "nombre": "Santuario",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Sanar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Sanar a las masas",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Sentido animal",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Servidor invisible",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Silencio",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Similitud",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Simulacro",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Símbolo",
+    "dados_de_efecto": "10d10"
+  },
+  {
+    "nombre": "Sugestión",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Taumaturgia",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Telekinesis",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Telepatía",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Teletransporte",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Tormenta de fuego",
+    "dados_de_efecto": "7d10"
+  },
+  {
+    "nombre": "Tormenta de granizo",
+    "dados_de_efecto": "2d8"
+  },
+  {
+    "nombre": "Tormenta de hielo",
+    "dados_de_efecto": "2d8"
+  },
+  {
+    "nombre": "Tormenta de venganza",
+    "dados_de_efecto": "2d6"
+  },
+  {
+    "nombre": "Toque de muerte",
+    "dados_de_efecto": "3d10"
+  },
+  {
+    "nombre": "Toque gélido",
+    "dados_de_efecto": "1d8"
+  },
+  {
+    "nombre": "Toque vampírico",
+    "dados_de_efecto": "3d6"
+  },
+  {
+    "nombre": "Transformación de Tenser",
+    "dados_de_efecto": "2d12"
+  },
+  {
+    "nombre": "Ventriloquía",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Ver invisibilidad",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Virote encantado",
+    "dados_de_efecto": "4d6"
+  },
+  {
+    "nombre": "Visión verdadera",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Volar",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Zancada prodigiosa",
+    "dados_de_efecto": "N/A"
+  },
+  {
+    "nombre": "Zona de verdad",
+    "dados_de_efecto": "N/A"
+  }
+]
